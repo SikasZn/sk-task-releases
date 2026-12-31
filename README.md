@@ -1,93 +1,77 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-escuro.svg">
-    <img src="docs/logo-claro.svg" alt="SK TASK STARTER" width="320">
-  </picture>
+  <img src="imagens/capa.webp" alt="SB CONTROL: Até 10 sites lado a lado, cada um com seu login" width="100%">
 </p>
 
 <p align="center">
-  <b>Todos os sites do seu trabalho num app só.</b><br>
-  Cada site numa guia isolada, até 10 lado a lado na mesma janela, sem perder o login e gastando pouca memória.
+  <img src="https://img.shields.io/github/v/release/SikasZn/sk-task-releases?label=vers%C3%A3o&color=12D6C5&labelColor=0B0710" alt="Versão">
+  <img src="https://img.shields.io/badge/Windows-10%20e%2011-12D6C5?labelColor=0B0710" alt="Windows 10 e 11">
+  <img src="https://img.shields.io/badge/atualiza%C3%A7%C3%A3o-autom%C3%A1tica-12D6C5?labelColor=0B0710" alt="Atualização automática">
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/SikasZn/sk-task-releases?label=baixar&style=for-the-badge&color=2563EB" alt="Baixar a versão mais recente"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1D4ED8?style=for-the-badge" alt="Windows 10 e 11">
-  <img src="https://img.shields.io/github/downloads/SikasZn/sk-task-releases/total?label=downloads&style=for-the-badge&color=38BDF8" alt="Downloads">
+  <a href="https://github.com/SikasZn/sk-task-releases/releases/latest"><b>Baixar para Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/s.b.point/"><b>Pedir acesso</b></a>
 </p>
+
+Os sites do seu trabalho em um aplicativo só. Cada guia tem o próprio login, então duas contas do mesmo site ficam abertas ao mesmo tempo sem se misturar.
 
 <p align="center">
-  <img src="docs/janela-lado-a-lado.png" alt="ChatGPT, Wikipédia e WhatsApp lado a lado na mesma janela" width="900">
+  <img src="imagens/demonstracao.webp" alt="Demonstração do SB CONTROL" width="100%">
 </p>
 
----
+## O que ele faz
 
-## ✨ Funcionalidades
+| | |
+|---|---|
+| **Guias separadas** | Cada uma com login e dados próprios. |
+| **Até 10 lado a lado** | Na mesma janela, com colunas que você ajusta arrastando. |
+| **Login guardado** | Os acessos continuam depois de fechar o aplicativo. |
+| **Modo econômico** | O que está parado gasta menos memória, sem sair da conta. |
+| **Do jeito que você deixou** | As janelas e colunas voltam na mesma posição. |
+| **Zoom por guia** | Cada site no tamanho que você prefere. |
 
-### 🗂️ Guias isoladas: várias contas do mesmo site
-Cada guia é um **perfil separado**, com seus próprios cookies, login e dados. Dá para ter o *WhatsApp Vendas* e o
-*WhatsApp Suporte*, ou três contas de ChatGPT, abertos ao mesmo tempo, sem uma interferir na outra.
+## Por dentro
 
-- Ícone de cada site buscado automaticamente
-- **Arraste para reordenar** e **fixe** as mais usadas no topo
-- Clique direito: abrir ao lado de outra, abrir em janela separada, renomear, fixar, sair da conta do site, remover
-- Mostra a situação de cada guia (na janela, em segundo plano, modo econômico) e quanto de memória ela usa
+### Tudo em um painel
 
-<p align="center"><img src="docs/guias.png" alt="Lista de guias com ícones, situação e memória de cada uma" width="820"></p>
+Veja o que está aberto e quanto de memória está em uso.
 
-### 🪟 Até 10 sites lado a lado
-Cada guia abre na sua própria janela, com a cara do app. Junte **até 10 guias na mesma janela**, em colunas que você
-redimensiona arrastando a divisória. Use quantas janelas quiser, até em monitores diferentes.
+<p align="center">
+  <img src="imagens/inicio.webp" alt="SB CONTROL: Tudo em um painel" width="100%">
+</p>
 
-- Barra de navegação completa: voltar, avançar, recarregar, início, endereço e **zoom por guia**
-- As janelas e a posição das colunas **voltam do jeito que estavam** quando você abre o app de novo
-- Links de outros sites abrem no seu navegador padrão; janelinhas de login ("Entrar com Google") abrem no app
+### Suas guias
 
-### 🔐 Login que não se perde
-Entrou uma vez, fica entrado. Os logins dos sites são **salvos no computador** e continuam lá depois de fechar o app ou
-reiniciar o Windows, inclusive nos sites que normalmente pedem login de novo a cada abertura.
+Arraste para mudar a ordem e clique com o botão direito para ver as opções.
 
-O **login com Google** funciona normalmente (Gmail, Agenda e o "Continuar com o Google" de sites como o ChatGPT).
+<p align="center">
+  <img src="imagens/guias.webp" alt="SB CONTROL: Suas guias" width="100%">
+</p>
 
-### 🍃 Modo econômico, sem deslogar
-Uma guia fora da tela e parada há 1 minuto entra sozinha no **modo econômico**: o app libera a memória que ela não está
-usando, **sem fechar e sem desconectar**. Ao voltar para ela, tudo continua exatamente onde estava.
+## Como começar
 
-- Uma guia parada cai de **~95 MB para 1–2 MB**
-- Botão **"Liberar memória agora"** e memória usada por cada guia nas Configurações
-- Opção de recarregar guias paradas há 3 horas, para zerar o que o site acumula ao longo do dia (sem deslogar)
+1. Baixe o instalador na [versão mais recente](https://github.com/SikasZn/sk-task-releases/releases/latest) e abra.
+2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o instalador não tem assinatura digital.
+3. Crie a sua conta. **O uso depende de autorização:** o pedido chega para a SB POINT, e o aplicativo abre quando for liberado.
+4. Depois, adicione as suas guias.
 
-<p align="center"><img src="docs/configuracoes.png" alt="Configurações: aparência e economia de memória" width="820"></p>
+As versões novas chegam sozinhas, sem precisar baixar de novo.
 
-### 🏠 Painel inicial
-Veja de relance quantas guias você tem, quantas estão abertas, quantas estão economizando memória e quanto o app está
-usando, e abra qualquer guia com um clique.
+## Com a cara da sua empresa
 
-<p align="center"><img src="docs/inicio.png" alt="Painel inicial com resumo e atalhos para as guias" width="820"></p>
+Nome, logo, cores e funções podem ser adaptados ao seu negócio. Fale com a gente no Instagram: [@s.b.point](https://www.instagram.com/s.b.point/).
 
-### 👤 Contas no próprio computador
-Cada pessoa que usa o computador tem a sua conta, com as suas guias. Os dados **ficam só no seu computador**, e a senha
-é guardada de forma protegida (hash). Opção "Lembrar de mim" para entrar direto.
+## Conheça a linha SB
 
-<p align="center"><img src="docs/login.png" alt="Tela de entrada do SK TASK STARTER" width="820"></p>
-
-### 🎨 E mais
-- Tema **claro**, **escuro** ou **igual ao Windows**
-- **Atualização automática**: o app confere se há versão nova ao abrir e a cada 4 horas, baixa em segundo plano e avisa
-- Registro de erros local para facilitar o suporte
+| Aplicativo | Para quê |
+|---|---|
+| [SB STARTER](https://github.com/SikasZn/sk-fire-starter-releases) | Vários WhatsApps na mesma tela |
+| [SB CRM](https://github.com/SikasZn/sk-vendas-releases) | Do pedido colado até a instalação |
+| **SB CONTROL** | Até 10 sites lado a lado, cada um com seu login |
+| [SB FIRE](https://github.com/SikasZn/sk-disp-releases) | Até 30 números em uma caixa de entrada |
+| [SB MAILING](https://github.com/SikasZn/sk-mailing-releases) | Listas por cidade, sem repetir cliente |
+| [SB API](https://github.com/SikasZn/sk-end-api-releases) | Atendimento e campanhas pela API oficial do WhatsApp |
 
 ---
 
-## 📥 Como instalar
-
-1. Baixe o **`SK-TASK-STARTER-Setup-x.y.z.exe`** na [última versão](../../releases/latest).
-2. Abra o instalador. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
-3. Pronto: crie sua conta e adicione as suas guias.
-
-Depois de instalado, o app **se atualiza sozinho**. Não precisa baixar de novo.
-
-**Requisitos:** Windows 10 ou 11 (64 bits).
-
----
-
-<p align="center"><sub>SK TASK STARTER · da família SK Fire Starter</sub></p>
+<p align="center"><sub>SB POINT. Os nomes, telefones e números das imagens são fictícios.</sub></p>
