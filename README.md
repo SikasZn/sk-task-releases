@@ -10,7 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/SikasZn/sk-task-releases/releases/latest"><b>Baixar para Windows</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/s.b.point/"><b>Pedir acesso</b></a>
+  <a href="https://wa.me/5544997109799?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20SB%20CONTROL."><b>Pedir acesso no WhatsApp</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/s.b.point/"><b>Instagram</b></a>
 </p>
 
 Os sites do seu trabalho em um aplicativo só. Cada guia tem o próprio login, então duas contas do mesmo site ficam abertas ao mesmo tempo sem se misturar.
@@ -59,7 +60,7 @@ As versões novas chegam sozinhas, sem precisar baixar de novo.
 
 ## Com a cara da sua empresa
 
-Nome, logo, cores e funções podem ser adaptados ao seu negócio. Fale com a gente no Instagram: [@s.b.point](https://www.instagram.com/s.b.point/).
+Nome, logo, cores e funções podem ser adaptados ao seu negócio. Fale com a gente no WhatsApp, [(44) 99710-9799](https://wa.me/5544997109799?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20SB%20CONTROL.), ou no Instagram, [@s.b.point](https://www.instagram.com/s.b.point/).
 
 ## Conheça a linha SB
 
